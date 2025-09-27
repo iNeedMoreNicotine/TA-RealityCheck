@@ -4,7 +4,6 @@ This project implements and evaluates **technical analysis trading strategies** 
 It applies **White’s Reality Check (WRC, White 2000)** to address **data-snooping bias** and test whether excess returns from strategies are statistically significant.
 
 This repository is a cleaned-up, reproducible version of my **Master’s thesis in Finance at National Taiwan University (陳柏言, 2023)**.
-📄 [Read Thesis abstract](./ABSTRACT.md)
 👉 [Full Thesis available at NTU Library](https://tdr.lib.ntu.edu.tw/jspui/handle/123456789/91210)
 
 ---
