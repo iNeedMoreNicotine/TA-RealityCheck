@@ -91,7 +91,7 @@ python src/pipeline/stats_summary.py
 ## Project Structure
 ```bash
 TA-RealityCheck/
-├── data/                # Raw, processed, and intermediate data
+├── data/                # Processed, and intermediate data
 ├── results/             # Final results
 ├── src/                 # Source code
 │   ├── config.py        # Path configuration
@@ -102,8 +102,11 @@ TA-RealityCheck/
 │       └── stats_summary.py
 └── archive/             # Experimental code
 ```
-⚠️ Full raw data is excluded from this repo due to file size.  
-Please contact the author or refer to external storage (Google Drive / Dropbox) for access.
+⚠️ Processed and intermediate data is excluded from this repo due to file size.  
+You can download the dataset here: [Google Drive Link](https://drive.google.com/drive/folders/1c_WK3x3L5riDjfHB3vbNx_8Wkiyex-nl?usp=sharing)  
+
+After downloading, simply copy the two folders `ForMending/` and `Processed/` into the `data/` directory of this repo, replacing the existing ones if necessary.  
+This will restore the complete dataset structure for reproducing the results.
 
 ---
 
