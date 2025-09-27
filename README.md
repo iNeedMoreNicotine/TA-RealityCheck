@@ -90,7 +90,7 @@ python src/pipeline/stats_summary.py
 ## Project Structure
 ```bash
 TA-RealityCheck/
-├── data/                # Processed, and intermediate data
+├── data/                # Processed, intermediate data and raw results
 ├── results/             # Final results
 ├── src/                 # Source code
 │   ├── config.py        # Path configuration
